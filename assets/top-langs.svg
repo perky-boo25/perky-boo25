@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-labelledby="langsTitle langsDesc">
   <title id="langsTitle">Most Used Languages</title>
-  <desc id="langsDesc">HTML: 55.34%, Dart: 21.24%, CSS: 10.32%, JavaScript: 10.02%, Python: 1.84%, C++: 1.23%</desc>
+  <desc id="langsDesc">HTML: 55.34%, Dart: 21.24%, CSS: 10.31%, JavaScript: 10.02%, Python: 1.85%, C++: 1.23%</desc>
   <style>
     .header {
       font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -28,9 +28,9 @@
     <rect x="0" y="0" width="445" height="10" rx="5" fill="#1f2037"/>
     <rect mask="url(#langBarMask)" x="0.00" y="0" width="246.29" height="10" fill="#e34c26"/>
     <rect mask="url(#langBarMask)" x="246.29" y="0" width="94.53" height="10" fill="#00B4AB"/>
-    <rect mask="url(#langBarMask)" x="340.82" y="0" width="45.93" height="10" fill="#663399"/>
-    <rect mask="url(#langBarMask)" x="386.74" y="0" width="44.59" height="10" fill="#f1e05a"/>
-    <rect mask="url(#langBarMask)" x="431.34" y="0" width="8.19" height="10" fill="#3572A5"/>
+    <rect mask="url(#langBarMask)" x="340.82" y="0" width="45.88" height="10" fill="#663399"/>
+    <rect mask="url(#langBarMask)" x="386.70" y="0" width="44.59" height="10" fill="#f1e05a"/>
+    <rect mask="url(#langBarMask)" x="431.29" y="0" width="8.23" height="10" fill="#3572A5"/>
     <rect mask="url(#langBarMask)" x="439.53" y="0" width="5.47" height="10" fill="#f34b7d"/>
   </g>
 
@@ -46,7 +46,7 @@
     </g>
     <g transform="translate(0, 56)">
       <circle cx="6" cy="6" r="6" fill="#663399"/>
-      <text x="20" y="10" class="lang-name">CSS <tspan class="lang-pct">10.32%</tspan></text>
+      <text x="20" y="10" class="lang-name">CSS <tspan class="lang-pct">10.31%</tspan></text>
     </g>
     <g transform="translate(220, 0)">
       <circle cx="6" cy="6" r="6" fill="#f1e05a"/>
@@ -54,7 +54,7 @@
     </g>
     <g transform="translate(220, 28)">
       <circle cx="6" cy="6" r="6" fill="#3572A5"/>
-      <text x="20" y="10" class="lang-name">Python <tspan class="lang-pct">1.84%</tspan></text>
+      <text x="20" y="10" class="lang-name">Python <tspan class="lang-pct">1.85%</tspan></text>
     </g>
     <g transform="translate(220, 56)">
       <circle cx="6" cy="6" r="6" fill="#f34b7d"/>
