@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-labelledby="langsTitle langsDesc">
   <title id="langsTitle">Most Used Languages</title>
-  <desc id="langsDesc">HTML: 55.34%, Dart: 21.24%, CSS: 10.31%, JavaScript: 10.02%, Python: 1.85%, C++: 1.23%</desc>
+  <desc id="langsDesc">HTML: 54.98%, Dart: 21.10%, CSS: 10.25%, JavaScript: 9.96%, Python: 2.49%, C++: 1.22%</desc>
   <style>
     .header {
       font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -26,39 +26,39 @@
       <rect x="0" y="0" width="445" height="10" rx="5" fill="white"/>
     </mask>
     <rect x="0" y="0" width="445" height="10" rx="5" fill="#1f2037"/>
-    <rect mask="url(#langBarMask)" x="0.00" y="0" width="246.29" height="10" fill="#e34c26"/>
-    <rect mask="url(#langBarMask)" x="246.29" y="0" width="94.53" height="10" fill="#00B4AB"/>
-    <rect mask="url(#langBarMask)" x="340.82" y="0" width="45.88" height="10" fill="#663399"/>
-    <rect mask="url(#langBarMask)" x="386.70" y="0" width="44.59" height="10" fill="#f1e05a"/>
-    <rect mask="url(#langBarMask)" x="431.29" y="0" width="8.23" height="10" fill="#3572A5"/>
-    <rect mask="url(#langBarMask)" x="439.53" y="0" width="5.47" height="10" fill="#f34b7d"/>
+    <rect mask="url(#langBarMask)" x="0.00" y="0" width="244.66" height="10" fill="#e34c26"/>
+    <rect mask="url(#langBarMask)" x="244.66" y="0" width="93.90" height="10" fill="#00B4AB"/>
+    <rect mask="url(#langBarMask)" x="338.56" y="0" width="45.61" height="10" fill="#663399"/>
+    <rect mask="url(#langBarMask)" x="384.17" y="0" width="44.32" height="10" fill="#f1e05a"/>
+    <rect mask="url(#langBarMask)" x="428.49" y="0" width="11.08" height="10" fill="#3572A5"/>
+    <rect mask="url(#langBarMask)" x="439.57" y="0" width="5.43" height="10" fill="#f34b7d"/>
   </g>
 
   <!-- Language Legend -->
   <g transform="translate(25, 92)">
     <g transform="translate(0, 0)">
       <circle cx="6" cy="6" r="6" fill="#e34c26"/>
-      <text x="20" y="10" class="lang-name">HTML <tspan class="lang-pct">55.34%</tspan></text>
+      <text x="20" y="10" class="lang-name">HTML <tspan class="lang-pct">54.98%</tspan></text>
     </g>
     <g transform="translate(0, 28)">
       <circle cx="6" cy="6" r="6" fill="#00B4AB"/>
-      <text x="20" y="10" class="lang-name">Dart <tspan class="lang-pct">21.24%</tspan></text>
+      <text x="20" y="10" class="lang-name">Dart <tspan class="lang-pct">21.10%</tspan></text>
     </g>
     <g transform="translate(0, 56)">
       <circle cx="6" cy="6" r="6" fill="#663399"/>
-      <text x="20" y="10" class="lang-name">CSS <tspan class="lang-pct">10.31%</tspan></text>
+      <text x="20" y="10" class="lang-name">CSS <tspan class="lang-pct">10.25%</tspan></text>
     </g>
     <g transform="translate(220, 0)">
       <circle cx="6" cy="6" r="6" fill="#f1e05a"/>
-      <text x="20" y="10" class="lang-name">JavaScript <tspan class="lang-pct">10.02%</tspan></text>
+      <text x="20" y="10" class="lang-name">JavaScript <tspan class="lang-pct">9.96%</tspan></text>
     </g>
     <g transform="translate(220, 28)">
       <circle cx="6" cy="6" r="6" fill="#3572A5"/>
-      <text x="20" y="10" class="lang-name">Python <tspan class="lang-pct">1.85%</tspan></text>
+      <text x="20" y="10" class="lang-name">Python <tspan class="lang-pct">2.49%</tspan></text>
     </g>
     <g transform="translate(220, 56)">
       <circle cx="6" cy="6" r="6" fill="#f34b7d"/>
-      <text x="20" y="10" class="lang-name">C++ <tspan class="lang-pct">1.23%</tspan></text>
+      <text x="20" y="10" class="lang-name">C++ <tspan class="lang-pct">1.22%</tspan></text>
     </g>
   </g>
 </svg>
